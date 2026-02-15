@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calculadora de Precio de Venta Online Gratis | Margen Neto</title>
+
+<meta name="description" content="Calculá el precio real de tu producto considerando comisión, impuestos y margen de ganancia. Ideal para emprendedores.">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">MargenNeto</div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+
+<nav class="sidebar" id="sidebar">
+    <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#calculadora">Calculadora</a></li>
+        <li><a href="#info">Cómo funciona</a></li>
+    </ul>
+</nav>
+
+<section id="hero" class="section">
+    <h1>Calculá el Precio Real de tu Producto</h1>
+    <p>Descubrí cuánto deberías cobrar para ganar realmente.</p>
+    <a href="#calculadora" class="btn">Calcular Ahora</a>
+</section>
+
+<section id="calculadora" class="section">
+    <div class="card">
+        <h2>Calculadora Profesional</h2>
+
+        <input type="number" id="costo" placeholder="Costo del producto">
+        <input type="number" id="envio" placeholder="Costo de envío">
+        <input type="number" id="comision" placeholder="Comisión (%)">
+        <input type="number" id="impuestos" placeholder="Impuestos (%)">
+        <input type="number" id="margen" placeholder="Margen deseado (%)">
+
+        <button id="btnCalcular">Calcular</button>
+
+        <div id="resultado" class="resultado"></div>
+    </div>
+</section>
+
+<section id="info" class="section">
+    <h2>¿Cómo funciona?</h2>
+    <p>Calcula automáticamente tu precio final considerando todos los costos.</p>
+</section>
+
+<footer>
+    © 2026 MargenNeto
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
